@@ -89,10 +89,11 @@ For details on the file naming convention and how to load the .h5 files in Pytho
 12. `notebooks/paper/Fig7_lags.ipynb`
 13. `notebooks/paper/SFig13_residuals.ipynb`
 14. `notebooks/paper/Fig3_decoding.ipynb`
-15. `notebooks/paper/SFig15_to_16_synthetic_data_lorenz.ipynb`
-16. `notebooks/paper/SFig15_to_16_synthetic_data_lorenz.ipynb`
-17. Adapted from the official challange leaderboard: https://neurallatents.github.io/; https://eval.ai/web/challenges/challenge-page/1256/
-18. Vector model schematics, no code
+15. `notebooks/paper/SFig15_to_17_synthetic_data_lorenz.ipynb`
+16. `notebooks/paper/SFig15_to_17_synthetic_data_lorenz.ipynb`
+17. `notebooks/paper/SFig15_to_17_synthetic_data_lorenz.ipynb`
+18. Adapted from the official challange leaderboard: https://neurallatents.github.io/; https://eval.ai/web/challenges/challenge-page/1256/
+19. Vector model schematics, no code
 
 # Notes on fixing problems
 
